@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "aaaseo": {
-      "type": "http",
-      "url": "https://aaaseo.work-47f.workers.dev/mcp"
-    }
-  }
-}
