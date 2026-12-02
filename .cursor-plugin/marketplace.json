@@ -1,0 +1,17 @@
+{
+  "name": "aaaseo",
+  "owner": {
+    "name": "AAASEO",
+    "email": "work@aaadigital.marketing"
+  },
+  "metadata": {
+    "description": "AAASEO's official Cursor plugin marketplace."
+  },
+  "plugins": [
+    {
+      "name": "aaaseo",
+      "source": "plugins/aaaseo",
+      "description": "SEO made simple. Research keywords and competitors, audit sites, track rankings, and use Search Console data from your agent."
+    }
+  ]
+}

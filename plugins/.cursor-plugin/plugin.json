@@ -1,0 +1,25 @@
+{
+  "name": "aaaseo",
+  "version": "1.1.1",
+  "description": "Research keywords and competitors, audit sites, track rankings and AI visibility, and use connected Search Console data from your AI assistant.",
+  "author": {
+    "name": "AAASEO",
+    "email": "work@aaadigital.marketing"
+  },
+  "homepage": "https://aaaseo.work-47f.workers.dev",
+  "repository": "https://github.com/AayushRd7/aaaseo",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "keyword-research",
+    "competitor-research",
+    "site-audit",
+    "backlinks",
+    "search-console",
+    "rank-tracking",
+    "local-seo"
+  ],
+  "logo": "https://aaaseo.work-47f.workers.dev/transparent-logo.png",
+  "skills": "skills",
+  "mcpServers": ".mcp.json"
+}

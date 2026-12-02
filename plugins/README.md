@@ -1,0 +1,55 @@
+# AAASEO for Cursor
+
+SEO made simple.
+
+AAASEO gives your agent real SEO data and guided workflows, so its advice is grounded in your website instead of generic recommendations.
+
+## What you can do
+
+- Find and evaluate keywords
+- Research competitors and content gaps
+- Audit a website and prioritize fixes
+- Analyze backlinks and find link prospects
+- Track organic and Google Maps rankings
+- Work with Google Search Console and Analytics data
+- Research AI prompts and track brand mentions, citations, and competitors
+
+The plugin includes twelve skills that guide Cursor through complete SEO workflows, plus the hosted AAASEO MCP server for live data and project management.
+
+## Connect
+
+Install the AAASEO plugin in Cursor. The first time Cursor uses an AAASEO tool, follow the OAuth prompt to sign in and approve the connection.
+
+You need an AAASEO account. The plugin package is free and open source. Hosted AAASEO plans and usage credits are described at [aaaseo.work-47f.workers.dev/pricing](https://aaaseo.work-47f.workers.dev/billing), and AAASEO can also be [self-hosted](https://aaaseo.work-47f.workers.dev/docs/self-hosting).
+
+## Try it
+
+- "Research keywords for my website and shortlist the best opportunities."
+- "Audit my website and tell me what to fix first."
+- "What does competitor.com rank for that I don't?"
+- "Which pages are close to ranking in Google Search Console?"
+- "Track my rankings for these keywords and summarize what changed."
+- "Help me choose prompts to track in AI answers, and show the cost first."
+
+## Included skills
+
+- AI prompt research
+- AI visibility audit
+- Competitive landscape
+- Competitor analysis
+- Keyword clustering
+- Keyword research
+- Link prospecting
+- Local SEO
+- SEO audit
+- SEO coach
+- SEO project setup
+- SEO report
+
+## Links
+
+- [AAASEO](https://aaaseo.work-47f.workers.dev)
+- [MCP documentation](https://aaaseo.work-47f.workers.dev/docs/mcp)
+- [Privacy policy](https://aaadigital.marketing/privacy)
+- [Terms](https://aaadigital.marketing/terms)
+- [Support](https://aaadigital.marketing/contact)

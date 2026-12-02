@@ -1,0 +1,16 @@
+{
+  "name": "aaaseo",
+  "owner": {
+    "name": "AAASEO",
+    "url": "https://aaaseo.work-47f.workers.dev"
+  },
+  "description": "AAASEO's official Claude Code plugin marketplace.",
+  "plugins": [
+    {
+      "name": "aaaseo",
+      "source": "./plugins/aaaseo",
+      "description": "Without good data, your agent gives generic advice. Keyword research, competitor research, backlinks, and site audits. All for $10/month.",
+      "category": "SEO"
+    }
+  ]
+}
