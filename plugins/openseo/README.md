@@ -14,7 +14,7 @@ OpenSEO gives your agent real SEO data and guided workflows, so its advice is gr
 - Work with Google Search Console and Analytics data
 - Research AI prompts and track brand mentions, citations, and competitors
 
-The plugin includes twelve skills that guide Cursor through complete SEO workflows, plus the hosted OpenSEO MCP server for live data and project management.
+The plugin includes skills that guide Cursor through complete SEO workflows — the SEO set below plus the marketing and ads packs — plus the hosted OpenSEO MCP server for live data and project management.
 
 ## Connect
 
@@ -33,6 +33,8 @@ You need an OpenSEO account. The plugin package is free and open source. Hosted 
 
 ## Included skills
 
+SEO workflows:
+
 - AI prompt research
 - AI visibility audit
 - Competitive landscape
@@ -43,8 +45,14 @@ You need an OpenSEO account. The plugin package is free and open source. Hosted 
 - Local SEO
 - SEO audit
 - SEO coach
+- SEO operator
 - SEO project setup
 - SEO report
+- Copywriting
+- CRO
+- Landing page design
+
+The plugin also ships two third-party skill packs under the MIT license: a marketing pack vendored from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) and a paid-ads pack vendored from [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads). See the `skills/` directory for the full list and the license texts that ship with them.
 
 ## Links
 

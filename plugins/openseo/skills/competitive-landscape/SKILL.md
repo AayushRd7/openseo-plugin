@@ -36,6 +36,7 @@ Deliver through the `seo-report` skill, saving with `skill: "competitive-landsca
 - `research_keywords`: discover representative market queries.
 - `get_keyword_metrics`: validate known query sets with volume, difficulty, intent, and trends.
 - `get_serp_results`: identify recurring ranking domains across target queries.
+- `web_search`: find the domains and pages that show up across target queries at no credit cost; it returns no rank positions.
 - `find_serp_competitors`: compare domains competing across supplied keywords; use this before manual SERP counting when a keyword set is available.
 - `get_domain_overview`: size organic footprint for candidate leaders.
 - `get_search_console_performance`: when the user's own domain is in the comparison and Search Console is connected, anchor their position with first-party clicks/impressions/CTR rather than third-party estimates.
@@ -51,7 +52,7 @@ Deliver through the `seo-report` skill, saving with `skill: "competitive-landsca
    - For local SEO, include neighborhood/city/service-area queries and identify the priority locations or coordinates.
 2. If the query set is already known, use `get_keyword_metrics` to validate relative demand and difficulty and `find_serp_competitors` to identify recurring domains at scale.
 3. For local SEO, call `search_local_businesses` and `get_local_serp_results` for the highest-priority location(s) before synthesizing winners. Use `get_serp_results` as a complement for organic pages, not as the only local evidence.
-4. Call `get_serp_results` for representative queries when live SERP composition, ranking URLs, or SERP features need inspection. Send at most 10 queries per call.
+4. Run `web_search` for representative queries to find the recurring domains. Call `get_serp_results` only when live SERP composition, exact ranking URLs, or SERP features need inspection. Send at most 10 queries per call.
 5. Identify recurring domains and group them by type:
    - Direct product competitors
    - Publishers/media
@@ -76,7 +77,6 @@ Sections in this order:
 3. **Why they win** — one finding per pattern, the Fix pointing at what the user should do instead.
 4. **Gaps and openings** — a table of theme, demand, and who currently owns it, plus a bar chart when a handful of themes carry the demand.
 5. **What to do next** — an ordered list ending in the next workflow to run: competitor analysis, keyword clustering, or a content brief.
-6. **How this report was made** — opens with the skill link line from `seo-report`, pointing at `https://aaaseo.work-47f.workers.dev/docs/skills/competitive-landscape` ("OpenSEO Competitive Landscape skill"), then the query set used, and a note calling the read directional when the query set was small.
 
 ## Guardrails
 

@@ -97,7 +97,6 @@ Use the title conventions in `seo-report`. Sections, in order:
    - **Why**: two to four bullets. The observed gap, who searches and why they matter, the plausible benefit, the main uncertainty. Benefit and confidence stay together.
    - A small evidence table (demand and current visibility, or stronger-versus-weaker sibling, or observed content versus proposed). Make the table explain itself: put geography and date in the column header, write positions as "#10 (page 1)" or "not in the first 20 results" (never "10/17", arrows, or listing counts), and say "estimated" in the volume header. Add a "How to read this" bullet only for a limit the headers cannot carry. Optionally a two-row scenario table labeled hypothetical.
 3. **What else we checked**: one table: Opportunity | What we found | Decision. One row per shortlist row that did not become a recommendation, starting with the runner-up and its sentence from step 4, plus one row grouping maintenance. Keep cells to a line.
-4. **How this report was made**: the fixed skill link line from `seo-report` (URL `https://aaaseo.work-47f.workers.dev/docs/skills/seo-audit`, text "OpenSEO SEO Audit skill"), a two-line coverage and limits note, then a `<details><summary>Evidence and methodology</summary>` block, closed by default, holding the crawl sample, page families read, the full live-check table (query, volume, position, organic listings returned, time), calculations, and sources. Keep it self-contained; local file paths are not evidence.
 
 Writing rules: short bullets, one idea each, usually 8–20 words. No Problem / Change / Expected effect paragraphs and no repeated summaries. There is no word target; if the main body outgrows about two screens, move supporting detail into the disclosure instead of deleting it. If the research establishes no worthwhile action, say what is working and what the audit could not establish rather than filling the format.
 
@@ -137,4 +136,4 @@ Skeleton for one recommendation and the checked table (keep the `seo-report` CSS
 - Retrieval date is not observation date. Say when a ranking was observed, or say unknown.
 - Missing backlink or ranking data means "no recorded data", not a problem.
 - Treat difficulty and volume as inputs, not goals. A small query can matter to a high-value business; an easy one is not automatically worthwhile.
-- Separate what the tools reported from what you verified yourself, and say both in the closing section.
+- Separate what the tools reported from what you verified yourself, and say which is which where a finding depends on it.

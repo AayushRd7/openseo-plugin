@@ -74,7 +74,6 @@ Sections in this order:
 4. **Maps coverage** — the grid drawn as described in "Drawing the grid" below, its four stat blocks, then what it shows: where visibility drops off, in which direction, and who wins there.
 5. **Q&A and posting** — only when the basics are already competitive.
 6. **What to do next** — an ordered list.
-7. **How this report was made** — opens with the skill link line from `seo-report`, pointing at `https://aaaseo.work-47f.workers.dev/docs/skills/local-seo` ("OpenSEO Local SEO skill"), then which tools returned what, plus a note reading each missing grid rank against that point's `resultsCount` rather than calling it invisibility.
 
 ## Drawing the grid
 

@@ -37,6 +37,7 @@ Deliver through the `seo-report` skill, saving with `skill: "keyword-research"`.
 - `get_ranked_keywords`: pull exact ranking keyword rows when a target domain or page is part of the research brief.
 - `get_search_console_performance`: when Search Console is connected, start from the project's real first-party demand — queries already earning impressions and near-ranking ("striking distance") terms. Pass `minPosition: 5, maxPosition: 20, minImpressions: 50` so the server filters the striking-distance rows for you (Google sorts by clicks and can't filter by position itself). Then hydrate those striking-distance queries with `get_keyword_metrics` to attach difficulty and intent.
 - `get_serp_results`: inspect SERPs for the top candidate terms, especially when intent is ambiguous. Pass the same `locationName` for the SERP in one city, county, or region.
+- `web_search`: see which sites and pages show up for a query right now. It costs no credits and returns no rank positions, so use it to discover who is present and spend `get_serp_results` only where exact positions, SERP features or the location change the recommendation.
 - `search_local_businesses`, `get_local_serp_results`, and `get_google_business_questions`: use for local SEO topics when a business/location radius matters.
 - `list_saved_keywords`: avoid duplicating already-saved work or use existing tags as context.
 - `save_keywords`: save selected keywords only after explicit user confirmation.
@@ -56,7 +57,7 @@ Deliver through the `seo-report` skill, saving with `skill: "keyword-research"`.
    - Useful volume/CPC signal
    - SERP where the user can plausibly compete
    - For local SEO, local-pack/Maps visibility and proximity fit
-8. Use `get_serp_results` for high-potential or ambiguous keywords when SERP intent would change the recommendation; keep the default check small.
+8. For high-potential or ambiguous keywords, run `web_search` first to see who shows up. Call `get_serp_results` only when exact rank positions, SERP features or a specific location would change the recommendation; keep that check small.
 9. Present a shortlist and a longer opportunity table.
 10. Ask before saving keywords. When saving, suggest concise tags such as `topic:<topic>`, `intent:<intent>`, or `page:<slug>`.
 
@@ -74,7 +75,6 @@ Sections in this order:
 4. **The longer opportunity list** — a second table, same columns.
 5. **Risks and caveats** — notes: SERP intent that would change the recommendation, missing metrics written as `unknown`, close-variant volumes that are one bucket rather than several.
 6. **What to do next** — an ordered list, including whether to run keyword clustering, write a content brief, or save the chosen keywords.
-7. **How this report was made** — opens with the skill link line from `seo-report`, pointing at `https://aaaseo.work-47f.workers.dev/docs/skills/keyword-research` ("OpenSEO Keyword Research skill"), then which tools returned what.
 
 ## Guardrails
 

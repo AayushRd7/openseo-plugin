@@ -82,7 +82,6 @@ Deliver through the `seo-report` skill, saving with `skill: "ai-prompt-research"
 2. **Openings**: one `h3` per leading opening with representative prompts, the brand's presence, and the cited domains with their source type.
 3. **All prompt groups**: one table. Group | Example prompt | Prompts | Your site cited | Brand mentioned | Most-cited domains.
 4. **Prompts worth tracking**: the 10–20 exact prompts, grouped, ready to add with **Track selected** in the app.
-5. **How this report was made**: the fixed skill link line from `seo-report` (URL `https://aaaseo.work-47f.workers.dev/docs/skills/ai-prompt-research`, text "OpenSEO AI Prompt Research skill"), the keywords researched, the market (US English), the research date, any prompt checked with `explore_prompt`, and a note that the questions and answers come from DataForSEO's dataset, built mostly from Google "People also ask" questions, not logged ChatGPT prompts or OpenSEO's own collected answers.
 
 In chat, lead with one shareable line built from the evidence, for example: "ChatGPT's answers about AI meeting notes cite G2 and two Reddit threads, not your site." Then the report link.
 
